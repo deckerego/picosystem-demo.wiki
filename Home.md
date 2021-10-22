@@ -6,8 +6,7 @@ The picosystem-demo project is an effort to learn a bit more about the [32blit S
 ## Topics
 
 The main topics picosystem-demo attempts to demonstrate are:
-1. [Creating sprite sheets, sprite sizes and dimensions](../Sprite-Sheets)
-1. Blit'ing sprites onto the screen by referring to sprite sheets
+1. [Blit'ing sprites onto the screen by referring to sprite sheets](../Sprite-Sheets)
 1. How maps are created and finally rendered as TileMaps
 1. Dealing with user input and (very basic) debouncing of holding down keys
 1. Saving and restoring game state
