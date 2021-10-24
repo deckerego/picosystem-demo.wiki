@@ -31,5 +31,5 @@ environment = new TileMap((uint8_t*)asset_tilemap, nullptr, Size(32, 32), screen
 
 picosystem-demo doesn't scroll the map (it's a fixed background), but if you wanted to scroll the map as a player moved you could add a matrix transformation to translate the TileMap from one location to another. For example, to move the map 8 pixels to the right you could issue the matrix translation during an `update` call:
 ```
-environment->transform *= Mat3::translation(Vec2(x_offset, y_offset));
+environment->transform *= Mat3::translation(Vec2(8, 0));
 ```
