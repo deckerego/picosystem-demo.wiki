@@ -7,7 +7,7 @@ A large group of sprites, like you might tile together to build a level or a map
 The [Tiled Editor](https://www.mapeditor.org) creates two files when you build a map: a map TMX file and a sprite sheet TSX file. The TSX sprite sheet file should refer to your [spritesheet](/deckerego/picosystem-demo/wiki/Sprite-Sheets) specifying a grid with of 8 pixels and a grid height of 8 pixels. This TSX file is referenced by a Tiled map file, which should also define tiles as 8 pixels by 8 pixels. While Tiled itself can draw maps with alternate pixel dimensions, the 32blit SDK will only use 8x8 tiles when drawing maps.
 
 The Tiled map file defined within picosystem-demo is a bit larger than the drawable area on a PicoSystem. While the map itself is 256x256 pixels wide, only 240x240 pixels are drawn on screen:
-
+/Users/deckerego/Downloads/Screen Shot 2021-10-24 at 5.43.08 PM.png
 
 
 TileMaps can be imported as assets by 32blit by pointing to a formatted map (TMX) file from Tiled. The spritesheet (TSX) file will be automatically imported based on the reference within the TMX file and doesn't need to be specified as an asset. Within picosystem-demo this is defined as:
