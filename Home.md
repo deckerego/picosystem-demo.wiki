@@ -8,7 +8,7 @@ The picosystem-demo project is an effort to learn a bit more about the [32blit S
 The main topics picosystem-demo attempts to demonstrate are:
 1. [Blit'ing sprites onto the screen by referring to sprite sheets](/deckerego/picosystem-demo/wiki/Sprite-Sheets)
 1. [How maps are created and finally rendered as TileMaps](/deckerego/picosystem-demo/wiki/Maps-and-TileMaps)
-1. Dealing with user input and (very basic) debouncing of holding down keys
+1. [Dealing with user input and (very basic) debouncing of holding down keys](/deckerego/picosystem-demo/wiki/User-Input)
 1. Saving and restoring game state
 1. Drawing fonts and rectangles without a sprite sheet
 
