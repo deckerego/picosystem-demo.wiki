@@ -10,7 +10,7 @@ The main topics picosystem-demo attempts to demonstrate are:
 1. [How maps are created and finally rendered as TileMaps](/deckerego/picosystem-demo/wiki/Maps-and-TileMaps)
 1. [Dealing with user input and (very basic) debouncing of holding down keys](/deckerego/picosystem-demo/wiki/User-Input)
 1. [Saving and restoring game state](/deckerego/picosystem-demo/wiki/Game-State)
-1. Drawing fonts and rectangles without a sprite sheet
+1. [Drawing fonts and rectangles without a sprite sheet](/deckerego/picosystem-demo/wiki/Drawing)
 
 
 ## Errata
