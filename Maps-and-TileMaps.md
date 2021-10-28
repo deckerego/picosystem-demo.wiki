@@ -26,6 +26,7 @@ screen.sprites = Surface::load(asset_sprites);
 environment = new TileMap((uint8_t*)asset_tilemap, nullptr, Size(32, 32), screen.sprites);
 ```
 
+Note that we are specifying that our map is 32 tiles wide and 32 tiles tall. The map dimension does need to be a multiple of 8; even though the PicoSystem has a 240x240 screen which would host 30x30 tiles at once, at minimum we need to specify a 32x32 map in order for the tiles to be rendered correctly.
 
 ## Scrolling the Map
 
