@@ -43,20 +43,9 @@ Where a sprite that is 16 pixels (calculated as 2 * 8 pixels) wide at 16 pixels 
 The code picosystem-demo uses to render the cursor icon is:
 ```
 void render_cursor() {
-  Point cursor_position = Point(8 + (cursor.location.first << 4), cursor.location.second << 4);
+  Point cursor_position = Point(8 + (cursor.location.first * 16), cursor.location.second * 16);
   screen.sprite(cursor.sprite, cursor_position);
 }
 ```
 
-This can be read as:
-```
-void render_cursor() {
-  Point cursor_position = Point(8 + (cursor.location.x * 16), cursor.location.y * 16);
-  Rect cursor_sprite = Rect(2, 2, 2, 2);
-  screen.sprite(cursor_sprite, cursor_position);
-}
-```
-
-Note that there are a few optimizations done in the actual code: 
-1. picosystem-demo uses logical shift left/right operations to do fast multiplication or division by numbers that are powers of 2. Since 16 is 2^4, we shift our integer four bits to the left to quickly multiply by 16.
-1. Instead of defining the sprite's location in the spritesheet within a function, we define it within the object that defines a cursor. This way if the location on the sprite sheet ever changes, we only need to change the code once (where Cursor is defined) rather than every function that might have to deal with blit'ing a sprite.
+Instead of defining the sprite's location in the spritesheet within a function, we define it within the object that defines a cursor. This way if the location on the sprite sheet ever changes, we only need to change the code once (where Cursor is defined) rather than every function that might have to deal with blit'ing a sprite.
